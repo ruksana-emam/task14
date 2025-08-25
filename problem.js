@@ -1,0 +1,56 @@
+const books = [
+  [101, "The Alchemist", "Paulo Coelho", "Fiction", 320, 4.7],
+  [102, "To Kill a Mockingbird", "Harper Lee", "Classic", 281, 4.8],
+  [103, "1984", "George Orwell", "Dystopian", 328, 4.6],
+  [104, "Sapiens", "Yuval Noah Harari", "History", 443, 4.9],
+  [105, "The Great Gatsby", "F. Scott Fitzgerald", "Classic", 180, 4.5],
+  [106, "Atomic Habits", "James Clear", "Self-Help", 320, 4.9],
+  [107, "The Catcher in the Rye", "J.D. Salinger", "Classic", 214, 4.3],
+  [108, "Harry Potter", "J.K. Rowling", "Fantasy", 410, 4.9],
+  [109, "The Power of Habit", "Charles Duhigg", "Self-Help", 371, 4.6],
+  [110, "The Hobbit", "J.R.R. Tolkien", "Fantasy", 310, 4.7],
+];
+
+//[Book ID, Title, Author, Genre, Pages, Rating]
+
+//  1.	Print all book titles.
+
+books.forEach((eachBook) => console.log(eachBook[1]));
+
+console.log("---------------------------------------");
+
+// 	2.	Find the total number of books in the collection.
+
+console.log(books.length);
+
+console.log("---------------------------------------");
+
+// 	3.	Print details of books in the “Classic” genre.
+
+let classics = books.filter((eachBook) => eachBook[3] === "Classic");
+console.log(classics);
+
+console.log("---------------------------------------");
+
+// 	4.	Print books with a rating higher than 4.7.
+let highRated = books.filter((eachBook) => eachBook[5] > 4.7);
+console.log(highRated);
+
+console.log("---------------------------------------");
+// 	5.	Print the details of the book “The Hobbit”.
+
+
+let hobbitDetails = books.find((eachBook) => eachBook[1] === "The Hobbit");
+console.log(hobbitDetails);
+
+
+console.log("---------------------------------------");
+// 	6.	Sort books based on page count in descending order.
+
+let sortedByPages = books.sort((a, b) => b[4] - a[4]);
+console.log(sortedByPages);
+
+// 	7.	Sort books based on ratings in ascending order.
+
+let sortedByratings = books.sort((a, b) => a[5] - b[5]);
+console.log(sortedByratings);
